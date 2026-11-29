@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-28T21:35:18.905304+00:00",
- "imsr_edition": "2026-11-28",
+ "generated_at": "2026-11-29T21:34:56.451559+00:00",
+ "imsr_edition": "2026-11-29",
  "imsr_source": "https://www.nifc.gov/nicc-files/sitreprt.pdf",
  "stable_url_lagged": false,
  "imsr": {
@@ -72,9 +72,9 @@
    {
     "gacc": "SACC",
     "pl": 2,
-    "incidents": 15,
-    "acres": 10560,
-    "personnel": 372
+    "incidents": 10,
+    "acres": 8199,
+    "personnel": 273
    }
   ],
   "cimts_committed": 0,
@@ -83,8 +83,8 @@
    {
     "name": "Dugger",
     "unit": "AL-ALF",
-    "acres": 600,
-    "ctn": 20,
+    "acres": 564,
+    "ctn": 50,
     "est": "12/4",
     "own": "FS",
     "team": null
@@ -93,7 +93,7 @@
     "name": "Little Ridge",
     "unit": "VA-VAF",
     "acres": 1507,
-    "ctn": 72,
+    "ctn": 78,
     "est": "12/6",
     "own": "FS",
     "team": null
