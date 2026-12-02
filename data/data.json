@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-01T04:29:58.027821+00:00",
- "imsr_edition": "2026-11-30",
+ "generated_at": "2026-12-02T12:17:28.572152+00:00",
+ "imsr_edition": "2026-12-01",
  "imsr_source": "https://www.nifc.gov/nicc-files/sitreprt.pdf",
  "stable_url_lagged": false,
  "imsr": {
@@ -65,36 +65,36 @@
    {
     "gacc": "EACC",
     "pl": 1,
-    "incidents": 0,
-    "acres": 0,
-    "personnel": 0
+    "incidents": 1,
+    "acres": 821,
+    "personnel": 1
    },
    {
     "gacc": "SACC",
-    "pl": 2,
-    "incidents": 10,
-    "acres": 8199,
-    "personnel": 273
+    "pl": 1,
+    "incidents": 8,
+    "acres": 7958,
+    "personnel": 245
    }
   ],
   "cimts_committed": 0,
   "teams": [],
   "fires": [
    {
+    "name": "Dugger",
+    "unit": "AL-ALF",
+    "acres": 567,
+    "ctn": 80,
+    "est": "12/4",
+    "own": "FS",
+    "team": null
+   },
+   {
     "name": "Little Ridge",
     "unit": "VA-VAF",
     "acres": 1507,
     "ctn": 78,
     "est": "12/6",
-    "own": "FS",
-    "team": null
-   },
-   {
-    "name": "Dugger",
-    "unit": "AL-ALF",
-    "acres": 564,
-    "ctn": 50,
-    "est": "12/4",
     "own": "FS",
     "team": null
    }
