@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-02T12:17:28.572152+00:00",
- "imsr_edition": "2026-12-01",
+ "generated_at": "2026-12-03T16:20:44.786781+00:00",
+ "imsr_edition": "2026-12-03",
  "imsr_source": "https://www.nifc.gov/nicc-files/sitreprt.pdf",
  "stable_url_lagged": false,
  "imsr": {
@@ -65,41 +65,50 @@
    {
     "gacc": "EACC",
     "pl": 1,
-    "incidents": 1,
-    "acres": 821,
-    "personnel": 1
+    "incidents": 0,
+    "acres": 0,
+    "personnel": 0
    },
    {
     "gacc": "SACC",
     "pl": 1,
-    "incidents": 8,
-    "acres": 7958,
-    "personnel": 245
+    "incidents": 7,
+    "acres": 6853,
+    "personnel": 246
    }
   ],
   "cimts_committed": 0,
   "teams": [],
   "fires": [
    {
+    "name": "Little Ridge",
+    "unit": "VA-VAF",
+    "acres": 1507,
+    "ctn": 77,
+    "est": "12/6",
+    "own": "FS",
+    "team": null
+   },
+   {
     "name": "Dugger",
     "unit": "AL-ALF",
     "acres": 567,
-    "ctn": 80,
+    "ctn": 87,
     "est": "12/4",
     "own": "FS",
     "team": null
    },
    {
-    "name": "Little Ridge",
-    "unit": "VA-VAF",
-    "acres": 1507,
-    "ctn": 78,
+    "name": "Apperson",
+    "unit": "OK-OSA",
+    "acres": 311,
+    "ctn": 50,
     "est": "12/6",
-    "own": "FS",
+    "own": "BIA",
     "team": null
    }
   ],
-  "discussion": ""
+  "discussion": "An upper-level low will move into the southern Plains today and push a strong cold front through the southern Plains to the Lower Mississippi Valley. Widespread showers with scattered thunderstorms, some severe, developing ahead of the front from central Texas and Oklahoma into the Lower to Mid-Mississippi Valleys. Rain over the central Plains will move into the Upper Mississippi Valley, Ohio Valley, and Great Lakes this afternoon and tonight. Dry conditions are likely to persist along the East Coast today amid above normal temperatures. Another Pacific storm will move into the West Coast today with widespread precipitation near and west of the Cascades, with snow levels of 4,000 to 6,000 feet from north to south. Precipitation will spread into much of California and the Intermountain West tonight, with moderate snow falling in the mountains. Cold and dry conditions will persist across Interior Alaska, with light to moderate precipitation for southwest and south-central Alaska as well as the panhandle. Strong trade winds are expected across Hawai\u2019i today with fewer showers expected for the windward areas."
  },
  "ledger": {
   "teams": [
