@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T21:50:15.451369+00:00",
- "imsr_edition": "2026-12-04",
+ "generated_at": "2026-12-05T21:45:15.018951+00:00",
+ "imsr_edition": "2026-12-05",
  "imsr_source": "https://www.nifc.gov/nicc-files/sitreprt.pdf",
  "stable_url_lagged": false,
  "imsr": {
@@ -74,7 +74,7 @@
     "pl": 1,
     "incidents": 6,
     "acres": 4616,
-    "personnel": 196
+    "personnel": 156
    }
   ],
   "cimts_committed": 0,
@@ -85,16 +85,7 @@
     "unit": "AL-ALF",
     "acres": 567,
     "ctn": 87,
-    "est": "12/4",
-    "own": "FS",
-    "team": null
-   },
-   {
-    "name": "Little Ridge",
-    "unit": "VA-VAF",
-    "acres": 1507,
-    "ctn": 94,
-    "est": "12/6",
+    "est": "12/11",
     "own": "FS",
     "team": null
    },
@@ -108,7 +99,7 @@
     "team": null
    }
   ],
-  "discussion": "Low pressure will move through the Great Lakes today, with the associated cold front moving through the Ohio, Tennessee, and Lower Mississippi Valleys. Widespread light to moderate rain is expected from the Lower Great Lakes into the Tennessee Valley and ahead of the front from the Appalachians to the Mid-Atlantic and Northeast. The rain will mix with snow in portions of northern New England. Drier conditions are expected today across much of the Plains with temperatures remaining above normal. Another cold front will move through the Intermountain West with light to moderate precipitation, with snow levels of 3,500 to 7,000 feet from north to south. Cold and dry conditions will persist across Interior Alaska, with light precipitation continuing in southwest and south-central Alaska as well as the panhandle. Strong trade winds will persist across Hawai\u2019i today isolated showers for the windward areas."
+  "discussion": "A strong storm will move from the central Rockies into the central Plains with heavy snow in the central Rockies becoming rain in the lower elevations of the central Plains. Showers and thunderstorms, some severe, will develop well ahead of the cold front across the central Plains into the Lower Mississippi Valley. Scattered very light precipitation will fall in the Upper Mississippi Valley, with snow near the Canadian border. Much of the East Coast will be drier today with well above normal temperatures but elevated relative humidity. The West Coast will also be drier with near to below normal temperatures that will extend into the Intermountain West. Cold and mostly dry conditions are expected across Alaska except for light snow in southeast Alaska and the eastern Interior. Strong trade winds will develop across Hawai\u2019i today as numerous windward showers continue with scattered showers in the lee."
  },
  "ledger": {
   "teams": [
