@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T21:45:15.018951+00:00",
- "imsr_edition": "2026-12-05",
+ "generated_at": "2026-12-06T21:38:47.547180+00:00",
+ "imsr_edition": "2026-12-06",
  "imsr_source": "https://www.nifc.gov/nicc-files/sitreprt.pdf",
  "stable_url_lagged": false,
  "imsr": {
@@ -74,7 +74,7 @@
     "pl": 1,
     "incidents": 6,
     "acres": 4616,
-    "personnel": 156
+    "personnel": 154
    }
   ],
   "cimts_committed": 0,
@@ -84,7 +84,7 @@
     "name": "Dugger",
     "unit": "AL-ALF",
     "acres": 567,
-    "ctn": 87,
+    "ctn": 90,
     "est": "12/11",
     "own": "FS",
     "team": null
@@ -99,7 +99,7 @@
     "team": null
    }
   ],
-  "discussion": "A strong storm will move from the central Rockies into the central Plains with heavy snow in the central Rockies becoming rain in the lower elevations of the central Plains. Showers and thunderstorms, some severe, will develop well ahead of the cold front across the central Plains into the Lower Mississippi Valley. Scattered very light precipitation will fall in the Upper Mississippi Valley, with snow near the Canadian border. Much of the East Coast will be drier today with well above normal temperatures but elevated relative humidity. The West Coast will also be drier with near to below normal temperatures that will extend into the Intermountain West. Cold and mostly dry conditions are expected across Alaska except for light snow in southeast Alaska and the eastern Interior. Strong trade winds will develop across Hawai\u2019i today as numerous windward showers continue with scattered showers in the lee."
+  "discussion": "A storm will move from the central Plains and Mid-Mississippi Valley into the Mid-Atlantic and Northeast today. Widespread rain is expected from the Lower Great Lakes and Northeast south to the Appalachians and northern Gulf Coast. Strong to severe thunderstorms are also expected to develop in the Ohio and Tennessee Valleys. Dry conditions will persist in most of Florida through the day, while drier conditions are expected in the afternoon for much of the Plains. Overall dry conditions are expected in much of the West, as well, except for showers moving into western Washington late in the day and overnight. Temperatures will remain well above normal for the eastern half of the country, with near to below normal temperatures in much of the West. Cold and mostly dry conditions are expected across Alaska except for light snow near much of the south coast. Strong trade winds will continue across Hawai\u2019i today with widespread windward showers and scattered showers in the lee."
  },
  "ledger": {
   "teams": [
