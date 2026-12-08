@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06T21:38:47.547180+00:00",
- "imsr_edition": "2026-12-06",
+ "generated_at": "2026-12-08T03:23:15.902597+00:00",
+ "imsr_edition": "2026-12-07",
  "imsr_source": "https://www.nifc.gov/nicc-files/sitreprt.pdf",
  "stable_url_lagged": false,
  "imsr": {
@@ -81,25 +81,16 @@
   "teams": [],
   "fires": [
    {
-    "name": "Dugger",
-    "unit": "AL-ALF",
-    "acres": 567,
-    "ctn": 90,
-    "est": "12/11",
-    "own": "FS",
-    "team": null
-   },
-   {
     "name": "Apperson",
     "unit": "OK-OSA",
     "acres": 311,
     "ctn": 50,
-    "est": "12/6",
+    "est": "UNK",
     "own": "BIA",
     "team": null
    }
   ],
-  "discussion": "A storm will move from the central Plains and Mid-Mississippi Valley into the Mid-Atlantic and Northeast today. Widespread rain is expected from the Lower Great Lakes and Northeast south to the Appalachians and northern Gulf Coast. Strong to severe thunderstorms are also expected to develop in the Ohio and Tennessee Valleys. Dry conditions will persist in most of Florida through the day, while drier conditions are expected in the afternoon for much of the Plains. Overall dry conditions are expected in much of the West, as well, except for showers moving into western Washington late in the day and overnight. Temperatures will remain well above normal for the eastern half of the country, with near to below normal temperatures in much of the West. Cold and mostly dry conditions are expected across Alaska except for light snow near much of the south coast. Strong trade winds will continue across Hawai\u2019i today with widespread windward showers and scattered showers in the lee."
+  "discussion": "A storm will move off the East Coast today, except for Florida which remains mostly dry, with widespread rain ending during the day and drier conditions expected overnight. Drier and cooler conditions are expected from the Appalachians to the Plains today. Much of the West will continue to see dry conditions with near to below normal temperatures, while a few showers are expected to persist in northwest Washington. Cold temperatures will continue across Alaska, with light snow south of the Alaska Range and some light snow spreading north of the range into the Interior overnight. Strong trade winds will persist across Hawai\u2019i with numerous windward showers, with a few showers into the lee."
  },
  "ledger": {
   "teams": [
