@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T03:23:15.902597+00:00",
- "imsr_edition": "2026-12-07",
+ "generated_at": "2026-12-09T00:33:36.741304+00:00",
+ "imsr_edition": "2026-12-08",
  "imsr_source": "https://www.nifc.gov/nicc-files/sitreprt.pdf",
  "stable_url_lagged": false,
  "imsr": {
@@ -58,9 +58,9 @@
    {
     "gacc": "RMCC",
     "pl": 2,
-    "incidents": 0,
-    "acres": 0,
-    "personnel": 0
+    "incidents": 1,
+    "acres": 7359,
+    "personnel": 1
    },
    {
     "gacc": "EACC",
@@ -74,23 +74,13 @@
     "pl": 1,
     "incidents": 6,
     "acres": 4616,
-    "personnel": 154
+    "personnel": 137
    }
   ],
   "cimts_committed": 0,
   "teams": [],
-  "fires": [
-   {
-    "name": "Apperson",
-    "unit": "OK-OSA",
-    "acres": 311,
-    "ctn": 50,
-    "est": "UNK",
-    "own": "BIA",
-    "team": null
-   }
-  ],
-  "discussion": "A storm will move off the East Coast today, except for Florida which remains mostly dry, with widespread rain ending during the day and drier conditions expected overnight. Drier and cooler conditions are expected from the Appalachians to the Plains today. Much of the West will continue to see dry conditions with near to below normal temperatures, while a few showers are expected to persist in northwest Washington. Cold temperatures will continue across Alaska, with light snow south of the Alaska Range and some light snow spreading north of the range into the Interior overnight. Strong trade winds will persist across Hawai\u2019i with numerous windward showers, with a few showers into the lee."
+  "fires": [],
+  "discussion": "Mostly dry conditions are expected from the Plains to the East Coast today, with temperatures above normal north of the Ohio River and closer to normal south of the river. A few light snow showers are possible in the higher elevations of the Northeast near the Canadian border, and showers may develop along the northern Gulf Coast as a weak front moves northward. A Pacific storm will move through the northern half of the West, with light to moderate precipitation and snow levels averaging 4,000 to 5,000 feet. Dry conditions will persist in the southern half of the West with near to below normal temperatures. Cold temperatures will continue across Alaska, with drier conditions today. Strong trade winds will persist across Hawai\u2019i with isolated windward showers, and elevated fire weather conditions are expected for the lee side of Maui."
  },
  "ledger": {
   "teams": [
