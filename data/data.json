@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10T04:55:48.353702+00:00",
- "imsr_edition": "2026-12-09",
+ "generated_at": "2026-12-11T06:58:56.668439+00:00",
+ "imsr_edition": "2026-12-10",
  "imsr_source": "https://www.nifc.gov/nicc-files/sitreprt.pdf",
  "stable_url_lagged": false,
  "imsr": {
@@ -72,15 +72,15 @@
    {
     "gacc": "SACC",
     "pl": 1,
-    "incidents": 4,
-    "acres": 4138,
-    "personnel": 113
+    "incidents": 5,
+    "acres": 4139,
+    "personnel": 130
    }
   ],
   "cimts_committed": 0,
   "teams": [],
   "fires": [],
-  "discussion": ""
+  "discussion": "A Pacific storm will move into the Northwest today and into the northern Rockies overnight, with moderate precipitation near and west of the Cascades and light precipitation to the east. However, much of the Columbia Basin will be breezy and dry due to downsloping west winds. Snow levels will start near 5,000 to 6,000 feet before falling to 2,000 feet overnight. The southern half of the West will persist as temperatures warm to slightly above normal. A cold front will move through the Great Lakes into the Appalachians and Mid-Atlantic, with scattered showers, falling as snow in Upper Michigan and the higher elevations of the Appalachians. Cold temperatures will continue across much of Alaska today, with light snow gradually ending across the southern and eastern Interior, with more snow moving into southwest Alaska tonight. Trade winds in Hawai\u2019i will weaken slightly but continue to be breezy, with scattered windward showers and isolated leeward showers."
  },
  "ledger": {
   "teams": [
