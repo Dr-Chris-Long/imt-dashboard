@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-12T06:57:09.710510+00:00",
- "imsr_edition": "2026-12-11",
+ "generated_at": "2026-12-13T05:30:40.397678+00:00",
+ "imsr_edition": "2026-12-12",
  "imsr_source": "https://www.nifc.gov/nicc-files/sitreprt.pdf",
  "stable_url_lagged": false,
  "imsr": {
@@ -72,9 +72,9 @@
    {
     "gacc": "SACC",
     "pl": 1,
-    "incidents": 4,
-    "acres": 4135,
-    "personnel": 121
+    "incidents": 3,
+    "acres": 2628,
+    "personnel": 82
    }
   ],
   "cimts_committed": 0,
