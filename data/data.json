@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-14T04:51:39.027801+00:00",
- "imsr_edition": "2026-12-13",
+ "generated_at": "2026-12-15T11:12:52.709509+00:00",
+ "imsr_edition": "2026-12-14",
  "imsr_source": "https://www.nifc.gov/nicc-files/sitreprt.pdf",
  "stable_url_lagged": false,
  "imsr": {
@@ -52,8 +52,8 @@
     "gacc": "SWCC",
     "pl": 1,
     "incidents": 1,
-    "acres": 900,
-    "personnel": 40
+    "acres": 908,
+    "personnel": 50
    },
    {
     "gacc": "RMCC",
@@ -72,9 +72,9 @@
    {
     "gacc": "SACC",
     "pl": 1,
-    "incidents": 3,
-    "acres": 2628,
-    "personnel": 82
+    "incidents": 4,
+    "acres": 2866,
+    "personnel": 103
    }
   ],
   "cimts_committed": 0,
@@ -83,8 +83,8 @@
    {
     "name": "Marsh 2",
     "unit": "AZ-CRD",
-    "acres": 900,
-    "ctn": 0,
+    "acres": 908,
+    "ctn": 25,
     "est": "12/20",
     "own": "BLM",
     "team": null
