@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T06:54:42.740884+00:00",
- "imsr_edition": "2026-12-15",
+ "generated_at": "2026-12-16T22:04:48.570445+00:00",
+ "imsr_edition": "2026-12-16",
  "imsr_source": "https://www.nifc.gov/nicc-files/sitreprt.pdf",
  "stable_url_lagged": false,
  "imsr": {
@@ -53,7 +53,7 @@
     "pl": 1,
     "incidents": 1,
     "acres": 908,
-    "personnel": 50
+    "personnel": 42
    },
    {
     "gacc": "RMCC",
@@ -65,16 +65,16 @@
    {
     "gacc": "EACC",
     "pl": 1,
-    "incidents": 1,
-    "acres": 821,
-    "personnel": 2
+    "incidents": 0,
+    "acres": 0,
+    "personnel": 0
    },
    {
     "gacc": "SACC",
     "pl": 1,
-    "incidents": 4,
-    "acres": 2866,
-    "personnel": 103
+    "incidents": 2,
+    "acres": 2865,
+    "personnel": 65
    }
   ],
   "cimts_committed": 0,
@@ -84,13 +84,13 @@
     "name": "Marsh 2",
     "unit": "AZ-CRD",
     "acres": 908,
-    "ctn": 30,
+    "ctn": 55,
     "est": "12/20",
     "own": "BLM",
     "team": null
    }
   ],
-  "discussion": "Breezy to strong trade winds are expected across Hawai\u2019i today with areas of low relative humidity for the lee sides creating locally elevated conditions. Breezy trade winds and dry conditions are also expected across Puerto Rico and the U.S. Virgin Islands. A fast-moving Pacific cold front will move through the Northwest and into the northern Rockies with light precipitation, falling as snow above 3,000 to 4,000 feet. Rain will continue along the East Coast, but gradually move offshore with a cold front, with locally heavy rain falling in central and south Florida. Colder air will filter in for the Great Lakes and Appalachians with some lake effect snow showers and rain changing to snow in the Appalachians. Otherwise, dry conditions will continue from California through the Southwest and into the southern Plains. Cold temperatures are expected across Alaska with scattered light snow showers."
+  "discussion": "Breezy to strong trade winds will begin to diminish across Hawai\u2019i today but localized elevated conditions will continue for the lee sides. A fast-moving cold front will move through the northern Plains and Great Lakes with light snow. As the cold front moves east and south, limited Gulf moisture will move north for scattered rain showers for the Mid-Mississippi and Ohio Valleys south to the northern Gulf Coast. Dry conditions are expected for much of the East Coast, but scattered showers and thunderstorms are expected to continue in south Florida. Isolated rain and snow showers will move into the northwestern U.S. with a weakening Pacific front, while dry conditions persist across California into the central and southern Rockies. Showers are expected along the southern Alaska coast and into the panhandle today with slightly warmer temperatures, with cold temperatures continuing over the Interior and snow showers spreading into the Alaska Range late in the day and overnight."
  },
  "ledger": {
   "teams": [
