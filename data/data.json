@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T22:04:48.570445+00:00",
- "imsr_edition": "2026-12-16",
+ "generated_at": "2026-12-17T18:51:13.678298+00:00",
+ "imsr_edition": "2026-12-17",
  "imsr_source": "https://www.nifc.gov/nicc-files/sitreprt.pdf",
  "stable_url_lagged": false,
  "imsr": {
@@ -72,9 +72,9 @@
    {
     "gacc": "SACC",
     "pl": 1,
-    "incidents": 2,
-    "acres": 2865,
-    "personnel": 65
+    "incidents": 3,
+    "acres": 2929,
+    "personnel": 73
    }
   ],
   "cimts_committed": 0,
@@ -84,13 +84,13 @@
     "name": "Marsh 2",
     "unit": "AZ-CRD",
     "acres": 908,
-    "ctn": 55,
+    "ctn": 67,
     "est": "12/20",
     "own": "BLM",
     "team": null
    }
   ],
-  "discussion": "Breezy to strong trade winds will begin to diminish across Hawai\u2019i today but localized elevated conditions will continue for the lee sides. A fast-moving cold front will move through the northern Plains and Great Lakes with light snow. As the cold front moves east and south, limited Gulf moisture will move north for scattered rain showers for the Mid-Mississippi and Ohio Valleys south to the northern Gulf Coast. Dry conditions are expected for much of the East Coast, but scattered showers and thunderstorms are expected to continue in south Florida. Isolated rain and snow showers will move into the northwestern U.S. with a weakening Pacific front, while dry conditions persist across California into the central and southern Rockies. Showers are expected along the southern Alaska coast and into the panhandle today with slightly warmer temperatures, with cold temperatures continuing over the Interior and snow showers spreading into the Alaska Range late in the day and overnight."
+  "discussion": "A weakening cold front will move through the Great Lakes and Northeast with scattered light snow showers, mixing with rain near the Ohio River and in the central Appalachians. Dry conditions are expected across much of the Southeast and Lower Mississippi Valley today amid seasonable temperatures. An atmospheric river will begin to make landfall in the Pacific Northwest late in the day and overnight, with heavy rain west of the Cascades and mixed rain and snow in the Cascades as snow levels rise from 3,000 feet to 5,000 feet. Precipitation will also move into the northern Rockies overnight, with snow levels remaining around 3,000 feet. Dry conditions will continue in California through the Southwest and into the southern Plains. Slightly warmer, but still cold, temperatures are expected across much of Alaska as light snow showers spread from the coast and Alaska Range into the Interior, with more widespread precipitation for the panhandle."
  },
  "ledger": {
   "teams": [
