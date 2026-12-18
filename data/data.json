@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T18:51:13.678298+00:00",
- "imsr_edition": "2026-12-17",
+ "generated_at": "2026-12-18T18:40:20.953259+00:00",
+ "imsr_edition": "2026-12-18",
  "imsr_source": "https://www.nifc.gov/nicc-files/sitreprt.pdf",
  "stable_url_lagged": false,
  "imsr": {
@@ -16,9 +16,9 @@
    {
     "gacc": "NWCC",
     "pl": 1,
-    "incidents": 1,
-    "acres": 720,
-    "personnel": 1
+    "incidents": 4,
+    "acres": 112353,
+    "personnel": 4
    },
    {
     "gacc": "ONCC",
@@ -53,7 +53,7 @@
     "pl": 1,
     "incidents": 1,
     "acres": 908,
-    "personnel": 42
+    "personnel": 15
    },
    {
     "gacc": "RMCC",
@@ -72,9 +72,9 @@
    {
     "gacc": "SACC",
     "pl": 1,
-    "incidents": 3,
-    "acres": 2929,
-    "personnel": 73
+    "incidents": 2,
+    "acres": 2362,
+    "personnel": 49
    }
   ],
   "cimts_committed": 0,
@@ -84,13 +84,13 @@
     "name": "Marsh 2",
     "unit": "AZ-CRD",
     "acres": 908,
-    "ctn": 67,
+    "ctn": 75,
     "est": "12/20",
     "own": "BLM",
     "team": null
    }
   ],
-  "discussion": "A weakening cold front will move through the Great Lakes and Northeast with scattered light snow showers, mixing with rain near the Ohio River and in the central Appalachians. Dry conditions are expected across much of the Southeast and Lower Mississippi Valley today amid seasonable temperatures. An atmospheric river will begin to make landfall in the Pacific Northwest late in the day and overnight, with heavy rain west of the Cascades and mixed rain and snow in the Cascades as snow levels rise from 3,000 feet to 5,000 feet. Precipitation will also move into the northern Rockies overnight, with snow levels remaining around 3,000 feet. Dry conditions will continue in California through the Southwest and into the southern Plains. Slightly warmer, but still cold, temperatures are expected across much of Alaska as light snow showers spread from the coast and Alaska Range into the Interior, with more widespread precipitation for the panhandle."
+  "discussion": "A cold front will move through the Northeast today, with scattered light snow showers focused on northern New York and New England and lake effect snow showers behind it for the Great Lakes. An atmospheric river will make landfall along the Northwest coast today, with heavy rain west of the Cascades and moderate precipitation spreading into the northern Rockies. Snow levels will average 3,000 to 5,000 feet, with heavy snow expected in the Washington Cascades and northern Rockies above these elevations. Dry conditions are expected across the southern two-thirds of the U.S. with temperatures slightly above normal in the West and slightly below normal in the Southeast. Very cold air will spread across western Alaska and the Interior, with light snow ending for the eastern Interior. Breezy trade winds will continue across Hawai\u2019i with windward showers returning, especially overnight."
  },
  "ledger": {
   "teams": [
