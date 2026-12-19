@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T18:40:20.953259+00:00",
- "imsr_edition": "2026-12-18",
+ "generated_at": "2026-12-19T18:08:42.874628+00:00",
+ "imsr_edition": "2026-12-19",
  "imsr_source": "https://www.nifc.gov/nicc-files/sitreprt.pdf",
  "stable_url_lagged": false,
  "imsr": {
@@ -16,9 +16,9 @@
    {
     "gacc": "NWCC",
     "pl": 1,
-    "incidents": 4,
-    "acres": 112353,
-    "personnel": 4
+    "incidents": 3,
+    "acres": 111633,
+    "personnel": 3
    },
    {
     "gacc": "ONCC",
@@ -84,13 +84,13 @@
     "name": "Marsh 2",
     "unit": "AZ-CRD",
     "acres": 908,
-    "ctn": 75,
+    "ctn": 85,
     "est": "12/20",
     "own": "BLM",
     "team": null
    }
   ],
-  "discussion": "A cold front will move through the Northeast today, with scattered light snow showers focused on northern New York and New England and lake effect snow showers behind it for the Great Lakes. An atmospheric river will make landfall along the Northwest coast today, with heavy rain west of the Cascades and moderate precipitation spreading into the northern Rockies. Snow levels will average 3,000 to 5,000 feet, with heavy snow expected in the Washington Cascades and northern Rockies above these elevations. Dry conditions are expected across the southern two-thirds of the U.S. with temperatures slightly above normal in the West and slightly below normal in the Southeast. Very cold air will spread across western Alaska and the Interior, with light snow ending for the eastern Interior. Breezy trade winds will continue across Hawai\u2019i with windward showers returning, especially overnight."
+  "discussion": "An atmospheric river will continue to move into the Northwest and northern Rockies today, with heavy rain west of the Cascades and moderate precipitation into the northern Rockies. Snow levels will average 3,000 to 5,000 feet, with heavy snow expected in the Washington Cascades and northern Rockies above these elevations, while snow levels rise to near 6,500 feet in Oregon to central Idaho. A cold front will move through the Upper Great Lakes with light snow and temperatures remaining near normal. Dry conditions are expected across the southern two-thirds of the U.S., except for light showers in south Texas. Above normal temperatures will continue in the West and spread into the Plains, while below normal temperatures continue in the Southeast. Very cold air will continue across interior Alaska and spread across the rest of the state, with a few light snow showers in the Alaska Range and central Interior. Moderate trade winds are expected in Hawai\u2019i, but increasing moisture and instability will lead to more windward showers and a few into the lee."
  },
  "ledger": {
   "teams": [
