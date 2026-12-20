@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T18:08:42.874628+00:00",
- "imsr_edition": "2026-12-19",
+ "generated_at": "2026-12-20T18:10:52.302082+00:00",
+ "imsr_edition": "2026-12-20",
  "imsr_source": "https://www.nifc.gov/nicc-files/sitreprt.pdf",
  "stable_url_lagged": false,
  "imsr": {
@@ -16,9 +16,9 @@
    {
     "gacc": "NWCC",
     "pl": 1,
-    "incidents": 3,
-    "acres": 111633,
-    "personnel": 3
+    "incidents": 0,
+    "acres": 0,
+    "personnel": 0
    },
    {
     "gacc": "ONCC",
@@ -90,7 +90,7 @@
     "team": null
    }
   ],
-  "discussion": "An atmospheric river will continue to move into the Northwest and northern Rockies today, with heavy rain west of the Cascades and moderate precipitation into the northern Rockies. Snow levels will average 3,000 to 5,000 feet, with heavy snow expected in the Washington Cascades and northern Rockies above these elevations, while snow levels rise to near 6,500 feet in Oregon to central Idaho. A cold front will move through the Upper Great Lakes with light snow and temperatures remaining near normal. Dry conditions are expected across the southern two-thirds of the U.S., except for light showers in south Texas. Above normal temperatures will continue in the West and spread into the Plains, while below normal temperatures continue in the Southeast. Very cold air will continue across interior Alaska and spread across the rest of the state, with a few light snow showers in the Alaska Range and central Interior. Moderate trade winds are expected in Hawai\u2019i, but increasing moisture and instability will lead to more windward showers and a few into the lee."
+  "discussion": "An atmospheric river will continue to affect the Northwest and northern Rockies and spread south into northern California tonight. Heavy rain and snow will continue for the Cascades westward, with moderate precipitation for the northern Rockies. Snow levels will remain elevated and 6,000 to 7,000 feet today from northern California to southern Idaho, but will fall in the Northwest and northern Rockies to 1,500 to 3,000 feet, with snow levels falling farther to the south overnight. A cold front will move through the Northeast with light snow showers for northern New York and northern New England. Dry conditions will persist across the southern half of the country, except for locally heavy showers along the Texas coast. Above normal temperatures will continue in the West and Plains, while below normal temperatures continue in the Southeast. Very cold air will continue across Alaska amid dry conditions. Trade winds weaken in Hawai\u2019i as a weak cold front approaches, with numerous showers for windward areas and scattered showers in the lee."
  },
  "ledger": {
   "teams": [
