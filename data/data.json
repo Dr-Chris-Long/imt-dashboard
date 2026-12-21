@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T18:10:52.302082+00:00",
- "imsr_edition": "2026-12-20",
+ "generated_at": "2026-12-21T21:57:27.897708+00:00",
+ "imsr_edition": "2026-12-21",
  "imsr_source": "https://www.nifc.gov/nicc-files/sitreprt.pdf",
  "stable_url_lagged": false,
  "imsr": {
@@ -72,9 +72,9 @@
    {
     "gacc": "SACC",
     "pl": 1,
-    "incidents": 2,
-    "acres": 2362,
-    "personnel": 49
+    "incidents": 3,
+    "acres": 2368,
+    "personnel": 51
    }
   ],
   "cimts_committed": 0,
@@ -85,12 +85,12 @@
     "unit": "AZ-CRD",
     "acres": 908,
     "ctn": 85,
-    "est": "12/20",
+    "est": "UNK",
     "own": "BLM",
     "team": null
    }
   ],
-  "discussion": "An atmospheric river will continue to affect the Northwest and northern Rockies and spread south into northern California tonight. Heavy rain and snow will continue for the Cascades westward, with moderate precipitation for the northern Rockies. Snow levels will remain elevated and 6,000 to 7,000 feet today from northern California to southern Idaho, but will fall in the Northwest and northern Rockies to 1,500 to 3,000 feet, with snow levels falling farther to the south overnight. A cold front will move through the Northeast with light snow showers for northern New York and northern New England. Dry conditions will persist across the southern half of the country, except for locally heavy showers along the Texas coast. Above normal temperatures will continue in the West and Plains, while below normal temperatures continue in the Southeast. Very cold air will continue across Alaska amid dry conditions. Trade winds weaken in Hawai\u2019i as a weak cold front approaches, with numerous showers for windward areas and scattered showers in the lee."
+  "discussion": "A cold front will move through the Intermountain West today, with scattered to widespread showers across much of the West. Snow levels will be 1,000 to 2,000 feet in the northern Intermountain West, with snow levels falling from near 7,000 feet to 3,000 to 4,000 feet in the southern half of the West behind the cold front. Snow in the mountains will be light to moderate overall, but heavier snow is likely in the Wasatch and San Juan Mountains. Temperatures will cool to below normal in much of the West, but well above normal temperatures are expected in the Midwest, with warming temperatures across much of the eastern U.S. Scattered showers will move into the Lower Mississippi Valley due to moist southerly flow off the Gulf. Very cold air will continue across most of Alaska, but a warm front will move into southwest Alaska with widespread light to moderate snowfall. Trade winds remain weak in Hawai\u2019i with numerous showers for windward areas and scattered showers in the lee."
  },
  "ledger": {
   "teams": [
