@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T19:49:29.992184+00:00",
- "imsr_edition": "2026-12-24",
+ "generated_at": "2026-12-25T19:36:33.018928+00:00",
+ "imsr_edition": "2026-12-25",
  "imsr_source": "https://www.nifc.gov/nicc-files/sitreprt.pdf",
  "stable_url_lagged": false,
  "imsr": {
@@ -51,9 +51,9 @@
    {
     "gacc": "SWCC",
     "pl": 1,
-    "incidents": 1,
-    "acres": 908,
-    "personnel": 15
+    "incidents": 0,
+    "acres": 0,
+    "personnel": 0
    },
    {
     "gacc": "RMCC",
