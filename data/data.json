@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T19:36:33.018928+00:00",
- "imsr_edition": "2026-12-25",
+ "generated_at": "2026-12-26T18:39:51.956552+00:00",
+ "imsr_edition": "2026-12-26",
  "imsr_source": "https://www.nifc.gov/nicc-files/sitreprt.pdf",
  "stable_url_lagged": false,
  "imsr": {
@@ -79,17 +79,7 @@
   ],
   "cimts_committed": 0,
   "teams": [],
-  "fires": [
-   {
-    "name": "Marsh 2",
-    "unit": "AZ-CRD",
-    "acres": 908,
-    "ctn": 85,
-    "est": "UNK",
-    "own": "BLM",
-    "team": null
-   }
-  ],
+  "fires": [],
   "discussion": ""
  },
  "ledger": {
