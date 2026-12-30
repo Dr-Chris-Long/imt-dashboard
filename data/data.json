@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-29T21:04:33.925267+00:00",
- "imsr_edition": "2026-12-29",
+ "generated_at": "2026-12-30T23:48:23.609635+00:00",
+ "imsr_edition": "2026-12-30",
  "imsr_source": "https://www.nifc.gov/nicc-files/sitreprt.pdf",
  "stable_url_lagged": false,
  "imsr": {
@@ -23,9 +23,9 @@
    {
     "gacc": "ONCC",
     "pl": 1,
-    "incidents": 0,
-    "acres": 0,
-    "personnel": 0
+    "incidents": 1,
+    "acres": 450,
+    "personnel": 189
    },
    {
     "gacc": "OSCC",
@@ -72,14 +72,33 @@
    {
     "gacc": "SACC",
     "pl": 1,
-    "incidents": 0,
-    "acres": 0,
-    "personnel": 0
+    "incidents": 2,
+    "acres": 2444,
+    "personnel": 53
    }
   ],
   "cimts_committed": 0,
   "teams": [],
-  "fires": [],
+  "fires": [
+   {
+    "name": "Spring Hollow",
+    "unit": "OK-OMA",
+    "acres": 384,
+    "ctn": 60,
+    "est": "1/1",
+    "own": "BIA",
+    "team": null
+   },
+   {
+    "name": "Kona",
+    "unit": "HI-HAWX",
+    "acres": 450,
+    "ctn": 0,
+    "est": "UNK",
+    "own": "CNTY",
+    "team": null
+   }
+  ],
   "discussion": ""
  },
  "ledger": {
