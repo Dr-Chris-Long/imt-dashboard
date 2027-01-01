@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-31T20:48:12.042459+00:00",
- "imsr_edition": "2026-12-31",
+ "generated_at": "2027-01-01T21:10:39.248040+00:00",
+ "imsr_edition": "2027-01-01",
  "imsr_source": "https://www.nifc.gov/nicc-files/sitreprt.pdf",
  "stable_url_lagged": false,
  "imsr": {
@@ -74,7 +74,7 @@
     "pl": 1,
     "incidents": 2,
     "acres": 2444,
-    "personnel": 53
+    "personnel": 44
    }
   ],
   "cimts_committed": 0,
@@ -84,7 +84,7 @@
     "name": "Spring Hollow",
     "unit": "OK-OMA",
     "acres": 384,
-    "ctn": 60,
+    "ctn": 90,
     "est": "1/1",
     "own": "BIA",
     "team": null
@@ -99,7 +99,7 @@
     "team": null
    }
   ],
-  "discussion": "A strong atmospheric river will continue to affect California into the Great Basin and southern Oregon. Heavy rain and areas of flooding will continue to affect the lower elevations of California, while heavy snow and strong winds continue in the mountains above 4,500 to 7,000 feet with blizzard conditions. Farther east in the Great Basin, precipitation will be lighter, with lower valley rain and snow falling above 5,000 feet, and scattered showers will continue in Washington to the northern Rockies. A weak cold front will move through the Upper Great Lakes with isolated snow showers. Otherwise, the rest of the country is expected to be dry. Temperatures will be well above normal across the Plains, with a gradual transition to near to below normal temperatures along both the East and West Coasts. Breezy trade winds will continue across Hawai\u2019i along with low relative humidity creating areas of elevated fire weather conditions. Very cold conditions will continue across western Alaska, while scattered light snow showers spread across central and eastern portions of the state."
+  "discussion": ""
  },
  "ledger": {
   "teams": [
